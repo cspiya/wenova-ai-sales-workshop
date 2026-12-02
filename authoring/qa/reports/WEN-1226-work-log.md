@@ -24,13 +24,13 @@ A tananyag kiadási kapujának zárása vagy tudatos nyitva hagyása a workshop 
 | 4 | 2026-11-19 04:10 | `session_01YaXeW2MwNpqXLjK6o2tEfg` | A második kísérlet rögzítése tesztbeállítási hibaként: `dca5d26` | Jegyzőkönyv frissítve |
 | 5 | 2026-11-19 | nincs adat a forrásokban | 3. telepítési kísérlet Windows Claude Code-ban | Sikeres, 62,7 s; az első indítás felmérése 116,5 s. Nem ellenőrzött: a plugin verziója |
 | 6 | 2026-11-19 04:15 | `session_01YaXeW2MwNpqXLjK6o2tEfg` | A H-1 javítása (privát repóra mutató link kikerült az 1. modulból), jegyzőkönyv véglegesítése: `6c8d611` | A H-2 nem hiba: a vetített diákon szándékosan nincs sáv |
-| 7 | 2026-11-19 04:15–04:17 | a merge-utasítást a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` session rögzítette | [#18](https://github.com/cspiya/wenova-ai-sales-workshop/pull/18) megnyitása és squash merge (`9b761c0`) | `Merge-basis: instruction` trailer, forrás a jegy; CI zöld |
+| 7 | 2026-11-19 04:15–04:17 | `session_01YaXeW2MwNpqXLjK6o2tEfg` (a `9b761c0` merge commit trailere); a merge-utasítást a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` session rögzítette | [#18](https://github.com/cspiya/wenova-ai-sales-workshop/pull/18) megnyitása és squash merge (`9b761c0`) | `Merge-basis: instruction` trailer, forrás a jegy; CI zöld |
 
 ## Döntések
 
 | Azonosító | Dátum | Döntés | Döntéshozó típusa és szerepköre | Indoklás | Alapja | Leváltja | Forrás |
 |---|---|---|---|---|---|---|---|
-| nincs azonosító (merge-utasítás) | 2026-11-19 | A #18 merge-elhető („#18 mehet”) | ember (tulajdonos) | nincs adat a forrásokban | WEN-1220/D14, WEN-1220/D15 a jegyzőkönyv döntésnaplója szerint | nincs | jegykomment `758ec68f`, az agent rögzítette a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` sessionből |
+| nincs azonosító (merge-utasítás) | 2026-11-19 | A #18 merge-elhető („#18 mehet”) | ember (tulajdonos) | nincs adat a forrásokban | nincs | nincs | a tulajdonos utasítása, jegykomment `758ec68f` (a merge commit `Decision-source` mezője is a WEN-1226 jegy), az agent rögzítette a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` sessionből |
 
 A jegy leírásában kért tulajdonosi döntések (LATE20 kupon, demó JS kivétel, hangdemó futtatási módja) a WEN-1220 jegyen születtek (WEN-1220/D2, D3, D4); a jegyzőkönyv 3. szakasza összesíti őket, ezért itt nem kapnak új azonosítót.
 
@@ -46,8 +46,8 @@ Automatikus GitHub-review: a Codex review-eszköz a `6c8d611` revízión megáll
 
 | # | Mikor, hol | Szándék | Mi történt | Ki vette észre | Ok | Javítás | Tanulság |
 |---|---|---|---|---|---|---|---|
-| C1 | 2026-11-19 04:00–04:02, 1. kísérlet | Telepítési próba tiszta profilon | A szűk engedélylista elutasította a `cp -R` másolást; 68,6 s után üres mappa | maga az agent | folyamathiba (`process failure`) | Új mappában 2. kísérlet | A próbakörnyezet engedélyeit a résztvevői környezethez kell igazítani |
-| C2 | 2026-11-19 04:09–04:10, 2. kísérlet | Ugyanez | A próbához hozzáadott `Bash(claude:*)` tiltás miatt az összetett letöltő parancs elutasítást kapott; 31,3 s | maga az agent | folyamathiba (`process failure`) | Rögzítés tesztbeállítási hibaként (`dca5d26`), majd a 3. kísérlet sikeres | Ugyanez |
+| C1 | 2026-11-19 04:00–04:02, 1. kísérlet | Telepítési próba tiszta profilon | A szűk engedélylista elutasította a `cp -R` másolást; 68,6 s után üres mappa | nincs adat a forrásokban | folyamathiba (`process failure`) | Új mappában 2. kísérlet | A próbakörnyezet engedélyeit a résztvevői környezethez kell igazítani |
+| C2 | 2026-11-19 04:09–04:10, 2. kísérlet | Ugyanez | A próbához hozzáadott `Bash(claude:*)` tiltás miatt az összetett letöltő parancs elutasítást kapott; 31,3 s | nincs adat a forrásokban | folyamathiba (`process failure`) | Rögzítés tesztbeállítási hibaként (`dca5d26`), majd a 3. kísérlet sikeres | Ugyanez |
 
 ## Tesztek
 

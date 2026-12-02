@@ -23,8 +23,8 @@ A tananyag böngészős átnézése 1440 és 390 px szélességen: kezdőlap, `m
 | 3 | 2026-11-19 01:27 | `6b54de9a-930a-42b7-9d1f-9232f717e5aa` (a rögzítő session) | A tulajdonos D1–D6 döntéseinek rögzítése a jegyen | Új követelmények ugyanazon az ágon |
 | 4 | 2026-11-19 01:32–01:48 | nincs adat a forrásokban | Oktatói arculat, linkszabályok, napirendi munkafüzet-linkek, jegyzőkönyv: `142be2b`, `a9fce70`, `1a4ac00` | Független review 5. köre PASS az `a9fce70` revízión |
 | 5 | 2026-11-19 01:48 | nincs adat a forrásokban | [#9](https://github.com/cspiya/wenova-ai-sales-workshop/pull/9) megnyitása, merge 02:19 (`70bc73d`, GitHub merge commit) | CI zöld; a merge-et a PR leírása a tulajdonos jóváhagyásához köti, ki indította: nincs adat a forrásokban |
-| 6 | 2026-11-19 02:20–02:31 | nincs adat a forrásokban | A D7 döntés: a Markdown „HTML-változat” linkjei a publikált oldalra: `ace2170`, `0fee8b7`, `5b2d69e`; [#11](https://github.com/cspiya/wenova-ai-sales-workshop/pull/11), merge 02:42 (`52a6181`) | 16 link változott, új teszt őrzi; CI zöld |
-| 7 | 2026-11-19 02:42–03:05 | nincs adat a forrásokban | A D9 és D10 szerinti két közönség, két arculat és a hallgatói linkhatár: `94ae0b6`, `7d2f850`, `f95f220`, `c368bb7`, `cc9974b`; [#12](https://github.com/cspiya/wenova-ai-sales-workshop/pull/12), merge 03:05 (`3478db2`) | Három független review-kör (VA-01 – VA-06), CI zöld |
+| 6 | 2026-11-19 02:20–02:31 | nincs adat a forrásokban | A D7 döntés: a Markdown „HTML-változat” linkjei a publikált oldalra: `ace2170`, `0fee8b7`, `5b2d69e`; [#11](https://github.com/cspiya/wenova-ai-sales-workshop/pull/11), merge 02:42 (`52a6181`, GitHub merge commit) | 16 link változott, új teszt őrzi; CI zöld; a #11 merge-alapja: nincs adat a forrásokban (a WEN-1220/D15 csak a #12-re és két másik munkára vonatkozik) |
+| 7 | 2026-11-19 02:42–03:05 | nincs adat a forrásokban | A D9 és D10 szerinti két közönség, két arculat és a hallgatói linkhatár: `94ae0b6`, `7d2f850`, `f95f220`, `c368bb7`, `cc9974b`; a `main` ág összefésülése az ágba: `b9207d3`; [#12](https://github.com/cspiya/wenova-ai-sales-workshop/pull/12), merge 03:05 (`3478db2`, GitHub merge commit) | Három független review-kör (VA-01 – VA-06), CI zöld; merge-alap: WEN-1220/D15 (WEN-1220 jegykomment `14351ada`), amely a #12-t név szerint felsorolja |
 | 8 | 2026-11-19 03:34–03:46 | `6b54de9a-930a-42b7-9d1f-9232f717e5aa` (a merge-utasítás rögzítése) | Az indulási blokk a hallgatói főoldal elejére: `35447b1`, `2b31283`; [#15](https://github.com/cspiya/wenova-ai-sales-workshop/pull/15), squash merge 03:46 (`009b636`) | `Merge-basis: instruction` trailer, forrás a jegy; CI zöld; független review nem futott |
 
 ## Döntések
@@ -63,7 +63,7 @@ A körök forrása a [vizuális jegyzőkönyv](2026-11-18-vizualis-review.md) é
 | Arculat 2. | `7d2f850` | REVISE | VA-04 KISEBB; javítás `f95f220` |
 | Arculat 3. | `f95f220` | REVISE | VA-05 FONTOS (hibás döntésazonosító a jegyzőkönyvben), VA-06 KISEBB; javítás `c368bb7` |
 
-A VA-05 és VA-06 javítása után nem futott új független kör (a jegyzőkönyv a WEN-1220/D14-re hivatkozik, a #12 leírása WEN-1220/D11-re; az eltérés a forrásokban feloldatlan). A #15 változását független reviewer nem nézte át.
+A VA-05 és VA-06 javítása után nem futott új független kör, a jegyzőkönyv szerint a WEN-1220/D14 alapján. A VA-05 éppen ezt az azonosítót érintette: az agent a döntést először D11-ként rögzítette, a független review észrevette, az azonosító D14 lett (WEN-1220 jegykomment `f0e8e19d`, javítás a jegyzőkönyvben: `c368bb7`). A #12 leírásában a régi D11 azonosító maradt. A #15 változását független reviewer nem nézte át.
 
 Automatikus GitHub-review: a Codex review-eszköz a #9 (`1a4ac00`), #11 (`0fee8b7`), #12 (`f95f220`) és #15 (`35447b1`) revízión megállapítás nélkül zárt.
 
@@ -83,6 +83,7 @@ Nyitva maradt a jegyzőkönyv szerint: VI-05 és VI-06 részben, VI-08, valamint
 | Teszt | Eredmény |
 |---|---|
 | `npm run check` az `a9fce70` revízión | PASS, 22 oldal, 1336 helyi hivatkozás, 20 lecke (jegyzőkönyv) |
+| `npm test` a `fffe650` revízión | 12/12, a maker futtatásában; a reviewer környezete nem tudta futtatni (jegykomment `cab8828d`) |
 | `npm test` az `a9fce70` revízión | 16/16, a maker futtatásában; a reviewer környezete nem tudta futtatni |
 | Hanglabor `selftest.mjs` | 20/20 |
 | `npm test` a #15 előtt | 31/31 (a #15 leírása) |
@@ -99,4 +100,4 @@ Nyitva maradt a jegyzőkönyv szerint: VI-05 és VI-06 részben, VI-08, valamint
 | # | Forrás | Súlyosság | Javaslat | Triázs döntés |
 |---|---|---|---|---|
 | T1 | Review körök | MAJOR | A nyitott VI-05, VI-06 és VI-08 pontok rendezése az előadók engedélyével | nyitott |
-| T2 | Review körök | MINOR | A #12 leírásában és a jegyzőkönyvben eltérő döntésazonosító (WEN-1220/D11 és D14) egyeztetése | nyitott |
+| T2 | Review körök | MINOR | A #12 leírásában elavult döntésazonosító áll (WEN-1220/D11 a helyes D14 helyett) | nyitott |

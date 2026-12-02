@@ -33,13 +33,13 @@ Az időpontok a commitok szerzői időbélyegei és a jegykommentek időpontjai.
 
 ## Döntések
 
-A döntések a jegykommentekben szerepelnek, mindegyiket az agent rögzítette a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` sessionből.
+A döntések a jegykommentekben szerepelnek. A WEN-1229/D1 – D3 kommentje szerint az agent rögzítette őket a `6b54de9a-930a-42b7-9d1f-9232f717e5aa` sessionből; a WEN-1225/D2 kommentje nem nevez meg rögzítőt vagy sessiont.
 
 | Azonosító | Dátum | Döntés | Döntéshozó típusa és szerepköre | Indoklás | Alapja | Leváltja | Forrás |
 |---|---|---|---|---|---|---|---|
 | WEN-1225/D2 | 2026-11-19 | Az agentikus rész végére bekerül a munkanapló | ember (tulajdonos) | A félreértésekből tanulunk, és javítjuk a folyamatokat | nincs adat a forrásokban | nincs | WEN-1229 jegykomment `68ad58b9` |
 | WEN-1229/D1 | 2026-11-19 | Szakmai review minden diára, diánkénti előadói jegyzet, amely a hallgatói anyagban is elérhető | ember (tulajdonos) | A diasor vizuálisan jó, tartalmilag több helyen kérdéses (például a tokenábra) | nincs | nincs | jegykomment `ec973477` |
-| WEN-1229/D2 | 2026-11-19 | A backpropagation, az attention és a transformer diáját érthetően újra kell írni | ember (tulajdonos) | Nem derül ki, melyiknek mi a lényege | WEN-1220/D14, D15 (merge-feltételek) | nincs | jegykomment `a0c23e83` |
+| WEN-1229/D2 | 2026-11-19 | A backpropagation, az attention és a transformer diáját érthetően újra kell írni | ember (tulajdonos) | Nem derül ki, melyiknek mi a lényege | nincs | nincs | jegykomment `a0c23e83` |
 | WEN-1229/D3 | 2026-11-19 | Két nagyságrendi dia: számítási és tárolási kapacitás, illetve paraméterszám és tanítási adat; kiegészítve a digitalizált és a tanításra használt adattal | ember (tulajdonos) | A nagyságrendi ugrás legyen érzékelhető; a telefonos állítást elsődleges forrásból kell ellenőrizni | nincs | nincs | jegykommentek `57ad29c0`, `1af02c76` |
 
 Megfigyelt változás, nem rögzített döntésként: a záróellenőrzés F4 megállapítását (az előadói jegyzet ne legyen a résztvevői anyagban) a készítő elutasította a WEN-1229/D1 alapján (`7def3e9`, jegyzőkönyv).

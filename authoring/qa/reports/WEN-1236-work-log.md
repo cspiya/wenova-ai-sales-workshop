@@ -20,7 +20,7 @@ A tulajdonos döntése szerint a workshop weboldalán mindenhol sorkizárt a fol
 |---|---|---|---|---|
 | 1 | 2026-11-19 03:51 | `6b54de9a-930a-42b7-9d1f-9232f717e5aa` (a jegy leírása szerint) | A tulajdonosi döntés rögzítése jegyként | WEN-1236 |
 | 2 | 2026-11-19 03:53 | Claude Code session `session_01YaXeW2MwNpqXLjK6o2tEfg` (commit trailer) | Közös stílus a `materials/assets/notebook.css` fájlban, szabály az `AGENTS.md` és az `authoring/README.md` fájlban, teszt a `render.test.cjs` fájlban: `c65343f` | 5 módosított fájl |
-| 3 | 2026-11-19 03:53–03:55 | nincs adat a forrásokban | [#17](https://github.com/cspiya/wenova-ai-sales-workshop/pull/17) megnyitása és squash merge (`453456d`) | CI zöld |
+| 3 | 2026-11-19 03:53–03:55 | `session_01YaXeW2MwNpqXLjK6o2tEfg` (a `453456d` merge commit és a #17 leírása) | [#17](https://github.com/cspiya/wenova-ai-sales-workshop/pull/17) megnyitása és squash merge (`453456d`) | CI zöld |
 
 ## Döntések
 
@@ -30,7 +30,7 @@ A tulajdonos döntése szerint a workshop weboldalán mindenhol sorkizárt a fol
 
 Megfigyelt változás, nem rögzített döntésként: a #17 a kivételek közé az idővonalat is felvette, amely a jegy listájában nem szerepel.
 
-A #17 merge-ére vonatkozó tulajdonosi utasítás vagy döntésazonosító: nincs adat a forrásokban. A merge commit nem tartalmaz `Merge-basis` trailert. A WEN-1220/D14 (a nyitott munkák sorrendben a `main` ágra kerülhetnek) lehetett az alapja, de ezt egyik forrás sem mondja ki.
+A #17 merge-ére vonatkozó tulajdonosi utasítás vagy döntésazonosító: nincs adat a forrásokban. A merge commit nem tartalmaz `Merge-basis` trailert.
 
 ## Review körök
 
