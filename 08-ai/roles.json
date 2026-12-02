@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "about": "Role table of wenova-ai-sales-workshop (WEN-1546, owner instruction 2026-12-02). Who may make which decisions, and who may approve a change to a guard file (08-ai/guard-files.txt). Accounts are GitHub user accounts, identified by login and numeric id, never by personal name (rule H12). A bot account cannot be listed. autonomousMerge lets an agent merge through wos.py merge into the integration branch (main) at levels D0 to D2, under the conditions of 09-engineering/agentic-engineering-method/03-decision-levels.md (green CI on the exact head, independent review PASS of the head revision). D3 stays human. guardAutoInstall stays false. wos.py reads this table at the base branch of each merge. The organisation-wide default that will replace per-repository copies is WEN-1545.",
+  "guardAutoInstall": false,
+  "autonomousMerge": {
+    "levels": ["D0", "D1", "D2"],
+    "bases": ["main"]
+  },
+  "accounts": [
+    {
+      "login": "cspiya",
+      "id": 12541508,
+      "role": "owner",
+      "decisionLevels": ["D0", "D1", "D2", "D3"],
+      "guardApproval": true
+    }
+  ]
+}

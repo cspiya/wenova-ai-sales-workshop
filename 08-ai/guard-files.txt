@@ -1,0 +1,25 @@
+# Guard files of this repository (WEN-1546, 2026-12-02). A change to any path below can widen what an AI agent may
+# do on its own here: its merge rights, its decision levels, its review gate, its hooks or CI.
+# Two layers (WEN-1190/D1). A pull request that touches an AUTHORITY path (first section) is approved and merged by
+# an entitled human (08-ai/roles.json), never by an agent: `python wos.py merge` (wenova-os) always refuses it. One
+# that touches only GUARDED paths (after the `#section: guarded` marker) an agent may merge with green CI on the
+# exact head, a PASS review of the head and a second independent PASS review of the same head (`--second-review`).
+# Format: one glob per line, relative to the repository root; `**` crosses folders, `*` and `?` do not;
+# forward slashes only. Blank lines and lines starting with # are ignored. Keep it short.
+
+# AUTHORITY layer, human-only: the list itself, the role table and the code owners file
+08-ai/guard-files.txt
+08-ai/roles.json
+.github/CODEOWNERS
+
+#section: guarded
+# GUARDED layer: agent merge with green CI, a PASS review and a second independent PASS review of the same head
+# agent instructions
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md
+
+# CI and agent configuration
+.github/**
+.claude/**
